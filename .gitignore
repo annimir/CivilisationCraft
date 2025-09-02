@@ -1,0 +1,24 @@
+# Идея
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build outputs
+target/
+build/
+dist/
+*.jar
+*.war
+
+# Логи и временные файлы
+logs/
+*.log
+.DS_Store
+
+# Базы данных (если вдруг файлы БД рядом с кодом)
+*.db
+*.sqlite
+
+# Docker
+.env
